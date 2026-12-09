@@ -1,0 +1,97 @@
+{
+  "n_records": 21799,
+  "n_patients": 18869,
+  "n_with_label": 21486,
+  "n_without_any_label_excluded": 313,
+  "splits": {
+    "train": {
+      "n_ecgs": 17164,
+      "n_patients": 14853,
+      "prevalence": {
+        "NORM": 0.4426,
+        "MI": 0.2551,
+        "STTC": 0.2439,
+        "CD": 0.2276,
+        "HYP": 0.1235,
+        "AFIB": 0.0732
+      },
+      "n_positive": {
+        "NORM": 7596,
+        "MI": 4379,
+        "STTC": 4186,
+        "CD": 3907,
+        "HYP": 2119,
+        "AFIB": 1257
+      },
+      "female_frac": 0.4788,
+      "age_band_counts": {
+        "<40": 2263,
+        "40-59": 5520,
+        "60-79": 7344,
+        "80+": 2037
+      },
+      "age_unknown": 0
+    },
+    "val": {
+      "n_ecgs": 2154,
+      "n_patients": 1919,
+      "prevalence": {
+        "NORM": 0.4434,
+        "MI": 0.2507,
+        "STTC": 0.2451,
+        "CD": 0.2298,
+        "HYP": 0.1244,
+        "AFIB": 0.0724
+      },
+      "n_positive": {
+        "NORM": 955,
+        "MI": 540,
+        "STTC": 528,
+        "CD": 495,
+        "HYP": 268,
+        "AFIB": 156
+      },
+      "female_frac": 0.48,
+      "age_band_counts": {
+        "<40": 284,
+        "40-59": 668,
+        "60-79": 919,
+        "80+": 283
+      },
+      "age_unknown": 0
+    },
+    "test": {
+      "n_ecgs": 2168,
+      "n_patients": 1881,
+      "prevalence": {
+        "NORM": 0.4442,
+        "MI": 0.2537,
+        "STTC": 0.2403,
+        "CD": 0.2288,
+        "HYP": 0.1208,
+        "AFIB": 0.0724
+      },
+      "n_positive": {
+        "NORM": 963,
+        "MI": 550,
+        "STTC": 521,
+        "CD": 496,
+        "HYP": 262,
+        "AFIB": 157
+      },
+      "female_frac": 0.4862,
+      "age_band_counts": {
+        "<40": 284,
+        "40-59": 640,
+        "60-79": 918,
+        "80+": 326
+      },
+      "age_unknown": 0
+    }
+  },
+  "leakage_check_patient_overlap": {
+    "train&val": 0,
+    "train&test": 0,
+    "val&test": 0
+  }
+}

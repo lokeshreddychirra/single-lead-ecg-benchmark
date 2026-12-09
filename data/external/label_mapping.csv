@@ -1,0 +1,60 @@
+code,name,abbreviation,superclass,role,reason,source_file
+164889003,atrial fibrillation,AF,AFIB,positive,atrial fibrillation (primary external endpoint),dx_mapping_scored.csv
+164890007,atrial flutter,AFL,AFL,positive,atrial flutter (kept as a separate sensitivity label),dx_mapping_scored.csv
+426783006,sinus rhythm,NSR,NORM,positive,sinus rhythm; NORM requires this to be the only diagnosis code of the record,dx_mapping_scored.csv
+195080001,atrial fibrillation and flutter,AFAFL,AFIB,ambiguous,"atrial fibrillation and flutter; record left out of the primary AFIB label, counted in AFIB_AFL",dx_mapping_unscored.csv
+426749004,chronic atrial fibrillation,CAF,AFIB,ambiguous,"chronic atrial fibrillation; record left out of the primary AFIB label, counted in AFIB_AFL",dx_mapping_unscored.csv
+282825002,paroxysmal atrial fibrillation,PAF,AFIB,ambiguous,"paroxysmal atrial fibrillation; record left out of the primary AFIB label, counted in AFIB_AFL",dx_mapping_unscored.csv
+314208002,rapid atrial fibrillation,RAF,AFIB,ambiguous,"rapid atrial fibrillation; record left out of the primary AFIB label, counted in AFIB_AFL",dx_mapping_unscored.csv
+164909002,left bundle branch block,LBBB,CD,positive,"left bundle branch block, PTB-XL CLBBB",dx_mapping_scored.csv
+733534002,complete left bundle branch block,CLBBB,CD,positive,"complete LBBB, scored as the same diagnosis as LBBB by the Challenge",dx_mapping_scored.csv
+59118001,right bundle branch block,RBBB,CD,positive,"right bundle branch block, PTB-XL CRBBB",dx_mapping_scored.csv
+713427006,complete right bundle branch block,CRBBB,CD,positive,"complete RBBB, scored as the same diagnosis as RBBB by the Challenge",dx_mapping_scored.csv
+713426002,incomplete right bundle branch block,IRBBB,CD,positive,"incomplete RBBB, PTB-XL IRBBB",dx_mapping_scored.csv
+251120003,incomplete left bundle branch block,ILBBB,CD,positive,"incomplete LBBB, PTB-XL ILBBB",dx_mapping_unscored.csv
+6374002,bundle branch block,BBB,CD,positive,"bundle branch block, side not stated; still a conduction disturbance",dx_mapping_scored.csv
+445118002,left anterior fascicular block,LAnFB,CD,positive,"left anterior fascicular block, PTB-XL LAFB",dx_mapping_scored.csv
+445211001,left posterior fascicular block,LPFB,CD,positive,"left posterior fascicular block, PTB-XL LPFB",dx_mapping_unscored.csv
+698252002,nonspecific intraventricular conduction disorder,NSIVCB,CD,positive,"non-specific intraventricular conduction disorder, PTB-XL IVCD",dx_mapping_scored.csv
+82226007,diffuse intraventricular block,DIB,CD,positive,"diffuse intraventricular block, an intraventricular conduction delay (IVCD)",dx_mapping_unscored.csv
+270492004,1st degree av block,IAVB,CD,positive,"first degree AV block, PTB-XL 1AVB",dx_mapping_scored.csv
+195042002,2nd degree av block,IIAVB,CD,positive,"second degree AV block, PTB-XL 2AVB",dx_mapping_unscored.csv
+54016002,mobitz type i wenckebach atrioventricular block,MoI,CD,positive,"Mobitz I (Wenckebach) block, a second degree AV block",dx_mapping_unscored.csv
+426183003,mobitz type II atrioventricular block,IIAVBII,CD,positive,"Mobitz II block, a second degree AV block",dx_mapping_unscored.csv
+27885002,complete heart block,CHB,CD,positive,"complete heart block, PTB-XL 3AVB",dx_mapping_unscored.csv
+233917008,av block,AVB,CD,positive,"AV block, degree not stated; still a conduction disturbance",dx_mapping_unscored.csv
+74390002,wolff parkinson white pattern,WPW,CD,positive,"Wolff-Parkinson-White pattern, PTB-XL WPW",dx_mapping_unscored.csv
+164947007,prolonged pr interval,LPR,CD,ambiguous,prolonged PR interval; close to 1AVB but not the same statement,dx_mapping_scored.csv
+195060002,ventricular pre excitation,VPEx,CD,ambiguous,ventricular pre-excitation; related to WPW but not identical,dx_mapping_unscored.csv
+50799005,atrioventricular dissociation,AVD,CD,ambiguous,"AV dissociation; a rhythm statement in PTB-XL, not a CD statement",dx_mapping_unscored.csv
+65778007,sinoatrial block,SAB,CD,ambiguous,sinoatrial block; no PTB-XL CD counterpart,dx_mapping_unscored.csv
+204384007,congenital incomplete atrioventricular heart block,CIAHB,CD,ambiguous,congenital incomplete AV block; not clearly 1AVB or 2AVB,dx_mapping_unscored.csv
+164934002,t wave abnormal,TAb,STTC,positive,"T wave abnormal, PTB-XL NDT",dx_mapping_scored.csv
+59931005,t wave inversion,TInv,STTC,positive,"T wave inversion, PTB-XL STTC T-wave statements",dx_mapping_scored.csv
+429622005,st depression,STD,STTC,positive,"ST depression, PTB-XL STD_ (STTC)",dx_mapping_unscored.csv
+164931005,st elevation,STE,STTC,positive,"ST elevation, PTB-XL STE_ (STTC)",dx_mapping_unscored.csv
+428750005,nonspecific st t abnormality,NSSTTA,STTC,positive,"non-specific ST-T abnormality, PTB-XL NST_",dx_mapping_unscored.csv
+55930002,s t changes,STC,STTC,positive,"ST changes, PTB-XL NST_",dx_mapping_unscored.csv
+164930006,st interval abnormal,STIAb,STTC,positive,"ST interval abnormal, PTB-XL NST_",dx_mapping_unscored.csv
+704997005,inferior ST segment depression,ISTD,STTC,positive,"inferior ST depression, PTB-XL STD_",dx_mapping_unscored.csv
+111975006,prolonged qt interval,LQT,STTC,positive,"prolonged QT interval, PTB-XL LNGQT (STTC)",dx_mapping_scored.csv
+426434006,anterior ischemia,AnMIs,STTC,positive,"anterior ischemia, PTB-XL ISCAN/ISCAS (STTC)",dx_mapping_unscored.csv
+425419005,inferior ischaemia,IIs,STTC,positive,"inferior ischaemia, PTB-XL ISCIN (STTC)",dx_mapping_unscored.csv
+425623009,lateral ischaemia,LIs,STTC,positive,"lateral ischaemia, PTB-XL ISCLA (STTC)",dx_mapping_unscored.csv
+164861001,myocardial ischemia,MIs,STTC,positive,"myocardial ischemia, PTB-XL ISC_ (STTC)",dx_mapping_unscored.csv
+413444003,acute myocardial ischemia,AMIs,STTC,positive,"acute myocardial ischemia, PTB-XL ISC_ (STTC)",dx_mapping_unscored.csv
+413844008,chronic myocardial ischemia,CMI,STTC,positive,"chronic myocardial ischemia, PTB-XL ISC_ (STTC)",dx_mapping_unscored.csv
+428417006,early repolarization,ERe,STTC,ambiguous,"early repolarization; usually a normal variant, no clean PTB-XL counterpart",dx_mapping_unscored.csv
+251259000,high t-voltage,HTV,STTC,ambiguous,high T-voltage; not an abnormality statement in PTB-XL,dx_mapping_unscored.csv
+164937009,u wave abnormal,UAb,STTC,ambiguous,abnormal U wave; no PTB-XL STTC counterpart,dx_mapping_unscored.csv
+164873001,left ventricular hypertrophy,LVH,HYP,positive,"left ventricular hypertrophy, PTB-XL LVH",dx_mapping_unscored.csv
+89792004,right ventricular hypertrophy,RVH,HYP,positive,"right ventricular hypertrophy, PTB-XL RVH",dx_mapping_unscored.csv
+266249003,ventricular hypertrophy,VH,HYP,positive,"ventricular hypertrophy, side not stated; PTB-XL HYP",dx_mapping_unscored.csv
+67741000119109,left atrial enlargement,LAE,HYP,positive,"left atrial enlargement, PTB-XL LAO/LAE",dx_mapping_unscored.csv
+446813000,left atrial hypertrophy,LAH,HYP,positive,"left atrial hypertrophy, PTB-XL LAO/LAE",dx_mapping_unscored.csv
+253352002,left atrial abnormality,LAA,HYP,positive,"left atrial abnormality, PTB-XL LAO/LAE",dx_mapping_unscored.csv
+446358003,right atrial hypertrophy,RAH,HYP,positive,"right atrial hypertrophy, PTB-XL RAO/RAE",dx_mapping_unscored.csv
+253339007,right atrial abnormality,RAAb,HYP,positive,"right atrial abnormality, PTB-XL RAO/RAE",dx_mapping_unscored.csv
+55827005,left ventricular high voltage,LVHV,HYP,ambiguous,"left ventricular high voltage; a voltage criterion only, not a diagnosis of LVH",dx_mapping_unscored.csv
+67751000119106,right atrial  high voltage,RAHV,HYP,ambiguous,right atrial high voltage; a voltage criterion only,dx_mapping_unscored.csv
+370365005,left ventricular strain,LVS,HYP,ambiguous,"left ventricular strain; a repolarisation pattern, not hypertrophy itself",dx_mapping_unscored.csv

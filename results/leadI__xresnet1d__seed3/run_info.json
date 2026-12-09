@@ -1,0 +1,27 @@
+{
+ "n_params": 401974,
+ "epochs_run": 23,
+ "best_epoch": 13,
+ "best_val_macro_auroc": 0.8607245704798715,
+ "train_time_s": 591.0843527317047,
+ "mean_epoch_time_s": 25.693467886551566,
+ "latency_ms_1thread": 1.8161499997404462,
+ "threads": 10,
+ "hyper": {
+  "epochs": 30,
+  "batch_size": 128,
+  "lr": 0.002,
+  "weight_decay": 0.01,
+  "patience": 10,
+  "amp_aug": 0.1
+ },
+ "setup": "leadI",
+ "model": "xresnet1d",
+ "seed": 3,
+ "smoke": false,
+ "torch": "2.15.0+cpu",
+ "n_train": 17164,
+ "n_val": 2154,
+ "n_test": 2168,
+ "norm": "per-lead z-score, train-set statistics"
+}

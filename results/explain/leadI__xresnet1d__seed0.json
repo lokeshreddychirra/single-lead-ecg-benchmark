@@ -1,0 +1,93 @@
+{
+ "run": "leadI__xresnet1d__seed0",
+ "steps": 32,
+ "n_per_class": 100,
+ "classes": {
+  "AFIB": {
+   "n": 100,
+   "completeness_rel_error_median": 0.13651098350531857,
+   "attribution_share": {
+    "P_region": 0.3069126573763788,
+    "QRS": 0.31892286110669377,
+    "ST_T": 0.24012339973822236,
+    "other": 0.13404108855960659
+   },
+   "time_coverage": {
+    "P_region": 0.3573800000000001,
+    "QRS": 0.20482,
+    "ST_T": 0.30163999999999996,
+    "other": 0.13616
+   }
+  },
+  "MI": {
+   "n": 100,
+   "completeness_rel_error_median": 0.07470457584085716,
+   "attribution_share": {
+    "P_region": 0.21516802441328764,
+    "QRS": 0.3405926429014653,
+    "ST_T": 0.3082825858704746,
+    "other": 0.13595675117510836
+   },
+   "time_coverage": {
+    "P_region": 0.30289,
+    "QRS": 0.17487000000000003,
+    "ST_T": 0.34607999999999994,
+    "other": 0.17615999999999998
+   }
+  }
+ },
+ "sanity": {
+  "AFIB": {
+   "+head": {
+    "spearman_mean": 0.5680997661797662,
+    "spearman_sd": 0.05001676041896537
+   },
+   "+stage4": {
+    "spearman_mean": 0.475129318009318,
+    "spearman_sd": 0.05306956104032859
+   },
+   "+stage3": {
+    "spearman_mean": 0.4621326209192686,
+    "spearman_sd": 0.057806218396964246
+   },
+   "+stage2": {
+    "spearman_mean": 0.439159823094345,
+    "spearman_sd": 0.06428392556704049
+   },
+   "+stage1": {
+    "spearman_mean": 0.40459854861221134,
+    "spearman_sd": 0.06709366166040404
+   },
+   "+stem": {
+    "spearman_mean": 0.3942903638884651,
+    "spearman_sd": 0.0673359834354561
+   }
+  },
+  "MI": {
+   "+head": {
+    "spearman_mean": 0.529028878778603,
+    "spearman_sd": 0.05776368041368406
+   },
+   "+stage4": {
+    "spearman_mean": 0.4716581643728842,
+    "spearman_sd": 0.06072930546000287
+   },
+   "+stage3": {
+    "spearman_mean": 0.45402976809385637,
+    "spearman_sd": 0.06488903510298528
+   },
+   "+stage2": {
+    "spearman_mean": 0.4442785270229912,
+    "spearman_sd": 0.06903289773236748
+   },
+   "+stage1": {
+    "spearman_mean": 0.42541761184233123,
+    "spearman_sd": 0.07013618305891513
+   },
+   "+stem": {
+    "spearman_mean": 0.4175015448341067,
+    "spearman_sd": 0.0755828306311084
+   }
+  }
+ }
+}

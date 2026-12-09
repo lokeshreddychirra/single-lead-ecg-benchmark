@@ -1,0 +1,31 @@
+{
+ "n_params": 809,
+ "n_params_note": "total boosted trees over the 6 binary models",
+ "best_iterations": [
+  145,
+  94,
+  201,
+  93,
+  71,
+  205
+ ],
+ "n_features": 34,
+ "train_time_s": 8.08625864982605,
+ "best_val_macro_auroc": 0.8240952055231192,
+ "threads": 10,
+ "hyper": {
+  "learning_rate": 0.05,
+  "num_leaves": 31,
+  "colsample_bytree": 0.5,
+  "subsample": 0.8
+ },
+ "setup": "leadI",
+ "model": "lgbm",
+ "seed": 4,
+ "smoke": false,
+ "torch": "2.15.0+cpu",
+ "n_train": 17164,
+ "n_val": 2154,
+ "n_test": 2168,
+ "norm": "per-lead z-score, train-set statistics"
+}

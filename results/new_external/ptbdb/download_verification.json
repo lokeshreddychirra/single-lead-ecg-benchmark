@@ -1,0 +1,17 @@
+{
+ "source": "https://physionet.org/files/ptbdb/1.0.0/",
+ "files_listed": 1652,
+ "checksum_entries": 1651,
+ "checksum_entries_not_in_listing": 0,
+ "files_missing": 0,
+ "size_mismatch": 0,
+ "sha256_mismatch": 0,
+ "no_checksum_entry": 0,
+ "bytes_verified": 1790142603,
+ "n_hea": 549,
+ "n_dat": 549,
+ "n_xyz": 549,
+ "not_listed_in_checksums": [
+  "SHA256SUMS.txt"
+ ]
+}

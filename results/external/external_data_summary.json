@@ -1,0 +1,131 @@
+{
+ "georgia": {
+  "dataset": "georgia",
+  "n_headers": 10344,
+  "n_kept": 10283,
+  "n_dropped": 61,
+  "dropped_by_reason": {
+   "shorter than 10 s": 52,
+   "all-zero lead": 9
+  },
+  "female_frac": 0.4635806671204901,
+  "age_median": 62.0,
+  "age_missing": 77,
+  "sex_missing": 0,
+  "age_band_counts": {
+   "<40": 1078,
+   "40-59": 3287,
+   "60-79": 4831,
+   "80+": 1010
+  },
+  "fs_orig": {
+   "500.0": 10283
+  },
+  "labels": {
+   "AFIB": {
+    "n_pos": 565,
+    "n_neg": 9718,
+    "n_excluded": 0
+   },
+   "AFL": {
+    "n_pos": 186,
+    "n_neg": 10097,
+    "n_excluded": 0
+   },
+   "AFIB_AFL": {
+    "n_pos": 736,
+    "n_neg": 9547,
+    "n_excluded": 0
+   },
+   "NORM": {
+    "n_pos": 1733,
+    "n_neg": 8550,
+    "n_excluded": 0
+   },
+   "ABN": {
+    "n_pos": 8550,
+    "n_neg": 1733,
+    "n_excluded": 0
+   },
+   "CD": {
+    "n_pos": 2223,
+    "n_neg": 8058,
+    "n_excluded": 2
+   },
+   "STTC": {
+    "n_pos": 4991,
+    "n_neg": 5208,
+    "n_excluded": 84
+   },
+   "HYP": {
+    "n_pos": 2157,
+    "n_neg": 8126,
+    "n_excluded": 0
+   }
+  }
+ },
+ "chapman": {
+  "dataset": "chapman",
+  "n_headers": 10247,
+  "n_kept": 10232,
+  "n_dropped": 15,
+  "dropped_by_reason": {
+   "all-zero lead": 15
+  },
+  "female_frac": 0.4403831118060985,
+  "age_median": 62.0,
+  "age_missing": 0,
+  "sex_missing": 0,
+  "age_band_counts": {
+   "<40": 1256,
+   "40-59": 3224,
+   "60-79": 4412,
+   "80+": 1340
+  },
+  "fs_orig": {
+   "500.0": 10232
+  },
+  "labels": {
+   "AFIB": {
+    "n_pos": 1780,
+    "n_neg": 8452,
+    "n_excluded": 0
+   },
+   "AFL": {
+    "n_pos": 438,
+    "n_neg": 9794,
+    "n_excluded": 0
+   },
+   "AFIB_AFL": {
+    "n_pos": 2218,
+    "n_neg": 8014,
+    "n_excluded": 0
+   },
+   "NORM": {
+    "n_pos": 1365,
+    "n_neg": 8867,
+    "n_excluded": 0
+   },
+   "ABN": {
+    "n_pos": 8867,
+    "n_neg": 1365,
+    "n_excluded": 0
+   },
+   "CD": {
+    "n_pos": 1201,
+    "n_neg": 9008,
+    "n_excluded": 23
+   },
+   "STTC": {
+    "n_pos": 2949,
+    "n_neg": 7252,
+    "n_excluded": 31
+   },
+   "HYP": {
+    "n_pos": 21,
+    "n_neg": 8910,
+    "n_excluded": 1301
+   }
+  }
+ }
+}

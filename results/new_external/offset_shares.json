@@ -1,0 +1,37 @@
+{
+ "ptbxl_test": {
+  "n": 2168,
+  "leadI_abs_mean_gt_0p5mV": 0.0,
+  "leadI_abs_mean_gt_0p5mV_n": 0,
+  "leadI_abs_mean_p95": 0.00910155475139618,
+  "any_of_12_leads_gt_0p5mV": 0.0
+ },
+ "cinc2017": {
+  "n": 8512,
+  "leadI_abs_mean_gt_0p5mV": 0.0,
+  "leadI_abs_mean_gt_0p5mV_n": 0,
+  "leadI_abs_mean_p95": 0.04856560751795769,
+  "any_of_12_leads_gt_0p5mV": null
+ },
+ "ptbdb": {
+  "n": 549,
+  "leadI_abs_mean_gt_0p5mV": 0.3296903460837887,
+  "leadI_abs_mean_gt_0p5mV_n": 181,
+  "leadI_abs_mean_p95": 2.0351974964141846,
+  "any_of_12_leads_gt_0p5mV": 0.7213114754098361
+ },
+ "georgia": {
+  "n": 10283,
+  "leadI_abs_mean_gt_0p5mV": 0.000291743654575513,
+  "leadI_abs_mean_gt_0p5mV_n": 3,
+  "leadI_abs_mean_p95": 0.029393520206212997,
+  "any_of_12_leads_gt_0p5mV": 0.0006807351940095302
+ },
+ "chapman": {
+  "n": 10232,
+  "leadI_abs_mean_gt_0p5mV": 0.0006841282251759187,
+  "leadI_abs_mean_gt_0p5mV_n": 7,
+  "leadI_abs_mean_p95": 0.03464808687567711,
+  "any_of_12_leads_gt_0p5mV": 0.007916340891321344
+ }
+}

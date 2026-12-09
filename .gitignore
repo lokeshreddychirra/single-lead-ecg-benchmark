@@ -1,0 +1,12 @@
+data/ptb-xl/
+data/cache/
+data/external/*
+!data/external/label_mapping.csv
+results/**/boot.npz
+results/logs/
+results_smoke/
+figures_smoke/
+manuscript/
+__pycache__/
+*.pyc
+.venv/

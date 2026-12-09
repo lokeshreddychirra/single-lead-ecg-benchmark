@@ -1,0 +1,31 @@
+{
+ "n_params": 1116,
+ "n_params_note": "total boosted trees over the 6 binary models",
+ "best_iterations": [
+  314,
+  254,
+  207,
+  76,
+  82,
+  183
+ ],
+ "n_features": 204,
+ "train_time_s": 16.86560821533203,
+ "best_val_macro_auroc": 0.880775436586227,
+ "threads": 10,
+ "hyper": {
+  "learning_rate": 0.05,
+  "num_leaves": 31,
+  "colsample_bytree": 0.5,
+  "subsample": 0.8
+ },
+ "setup": "limb6",
+ "model": "lgbm",
+ "seed": 1,
+ "smoke": false,
+ "torch": "2.15.0+cpu",
+ "n_train": 17164,
+ "n_val": 2154,
+ "n_test": 2168,
+ "norm": "per-lead z-score, train-set statistics"
+}

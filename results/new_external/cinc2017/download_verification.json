@@ -1,0 +1,25 @@
+{
+ "source": "https://physionet.org/files/challenge-2017/1.0.0/",
+ "zip_size_listed": 99226822,
+ "zip_size_on_disk": 99226822,
+ "zip_sha256": "25fdbab36bb6724b66a4d2c26ff89f6b9d6ff87e6aed714d24cf5bf071cd1255",
+ "zip_checksum_note": "PhysioNet publishes no SHA-256 for the zip (project SHA256SUMS.txt returns 404, training/SHA256SUMS covers the record files and REFERENCE.csv only)",
+ "reference_csv_sha256": "0413324b869b168ba1878abfec96589bda1e9aa5e9fcb82ce9a15afa4c644b0b",
+ "reference_csv_sha256_match": true,
+ "zip_reference_csv_labels_differing_from_published_training_REFERENCE_csv": 148,
+ "label_file_used": "REFERENCE.csv downloaded from training/ (SHA-256 matches training/SHA256SUMS)",
+ "no_checksum_entry_examples": [
+  "training2017/REFERENCE-original.csv"
+ ],
+ "zip_members": 17059,
+ "extracted_sha256_match": 17056,
+ "extracted_sha256_mismatch": 2,
+ "extracted_no_checksum_entry": 1,
+ "extracted_missing": 0,
+ "mismatch_examples": [
+  "training2017/RECORDS",
+  "training2017/REFERENCE.csv"
+ ],
+ "n_mat": 8528,
+ "n_hea": 8528
+}

@@ -1,0 +1,11 @@
+# Tested with Python 3.12 on Windows 11 (CPU only). All installed from PyPI.
+torch==2.15.0
+numpy==2.5.5
+pandas==3.1.1
+pyarrow==26.0.1
+scipy==1.18.1
+scikit-learn==1.9.1
+lightgbm==4.7.0
+wfdb==4.3.1
+joblib==1.6.0
+matplotlib==3.11.2
