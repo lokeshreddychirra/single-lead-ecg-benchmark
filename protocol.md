@@ -2,7 +2,7 @@
 
 **Working title:** Is Your Smartwatch Enough? Single-Lead vs 12-Lead Deep Learning ECG -
 Accuracy, Calibration, and Fairness Across Age and Sex
-**Status:** draft for author approval (2026-11-17). Written before any model is trained.
+**Status:** approved by the author (approval confirmed 2026-12-08). Written on 2026-11-17, before any model was trained.
 
 ## Question
 Does a deep-learning model that sees only lead I (what a smartwatch records) match a 12-lead
