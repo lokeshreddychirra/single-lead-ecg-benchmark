@@ -13,6 +13,7 @@ authors:
     orcid: "https://orcid.org/0009-0009-1904-762X"
     affiliation: "Department of Internal Medicine, WellStar Spalding Regional Hospital, Griffin, GA, USA"
 repository-code: "https://github.com/lokeshreddychirra/single-lead-ecg-benchmark"
+doi: "10.5281/zenodo.24990687"
 version: "1.0.0"
 date-released: "2026-12-08"
 preferred-citation:

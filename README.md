@@ -4,6 +4,8 @@ Code, trained weights and results for the paper
 
 > Chirra LR, Maddika SR. *Single-Lead versus 12-Lead Deep Learning ECG: Preserved Atrial Fibrillation Detection, Reduced Myocardial Infarction Discrimination.* Manuscript in preparation, 2026.
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24990687.svg)](https://doi.org/10.5281/zenodo.24990687)
+
 The study trains the same models on 12 leads, the six limb leads, lead II and lead I (the lead a smartwatch records, here from hospital ECGs) of PTB-XL, and compares what each diagnosis loses. It covers accuracy, calibration, results by sex and age, and an external check on two datasets from the PhysioNet/Computing in Cardiology Challenge 2021. Post hoc analyses added after a pre-submission review test the frozen models on handheld single-lead recordings (Challenge 2017, AliveCor) and on the PTB Diagnostic ECG Database (case-control, MI). The study protocol (`protocol.md`) was written before any model was trained.
 
 ## Main results (PTB-XL test fold, ResNet-1D, mean over 5 seeds)
@@ -86,4 +88,4 @@ See the paper and `protocol.md` for details.
 
 ## Licence and citation
 
-Code: MIT (see `LICENSE`). Datasets keep their own licences (CC BY 4.0) and require citation of the original publications (see `DATA_CARD.md`). If you use this repository, please cite the paper (see `CITATION.cff`).
+Code: MIT (see `LICENSE`). Datasets keep their own licences (CC BY 4.0) and require citation of the original publications (see `DATA_CARD.md`). If you use this repository, please cite the paper and the archived code: Chirra LR, Maddika SR. single-lead-ecg-benchmark (software). Zenodo. https://doi.org/10.5281/zenodo.24990687 (all versions; version 1.0.0 is https://doi.org/10.5281/zenodo.24990688). See `CITATION.cff`.
