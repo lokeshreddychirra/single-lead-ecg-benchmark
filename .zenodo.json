@@ -1,0 +1,23 @@
+{
+  "title": "Single-lead versus 12-lead deep learning ECG benchmark (PTB-XL): code, weights and results",
+  "upload_type": "software",
+  "description": "<p>Code, trained model weights, predictions and result tables for a benchmark that trains the same deep learning models on 12 leads, the six limb leads, lead II and lead I of PTB-XL and compares what each diagnosis loses. External tests use the Georgia and Chapman-Shaoxing sets of the PhysioNet/Computing in Cardiology Challenge 2021; post hoc tests use handheld single-lead recordings from Challenge 2017 and the PTB Diagnostic ECG Database. The archive accompanies the manuscript \"Single-Lead versus 12-Lead Deep Learning ECG: Preserved Atrial Fibrillation Detection, Reduced Myocardial Infarction Discrimination\" (in preparation). The ECG datasets themselves are not redistributed; the README explains how to download them from PhysioNet.</p>",
+  "creators": [
+    {
+      "name": "Chirra, Lokesh Reddy",
+      "orcid": "0009-0000-7633-761X"
+    }
+  ],
+  "keywords": [
+    "electrocardiography",
+    "single-lead ECG",
+    "deep learning",
+    "atrial fibrillation",
+    "myocardial infarction",
+    "PTB-XL",
+    "wearable devices",
+    "calibration"
+  ],
+  "license": "mit",
+  "access_right": "open"
+}
