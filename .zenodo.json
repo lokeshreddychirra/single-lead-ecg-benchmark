@@ -5,7 +5,13 @@
   "creators": [
     {
       "name": "Chirra, Lokesh Reddy",
-      "orcid": "0009-0000-7633-761X"
+      "orcid": "0009-0000-7633-761X",
+      "affiliation": "Independent Researcher"
+    },
+    {
+      "name": "Maddika, Srikanth Reddy",
+      "orcid": "0009-0009-1904-762X",
+      "affiliation": "Department of Internal Medicine, WellStar Spalding Regional Hospital, Griffin, GA, USA"
     }
   ],
   "keywords": [

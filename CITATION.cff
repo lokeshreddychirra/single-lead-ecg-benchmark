@@ -7,6 +7,11 @@ authors:
   - family-names: Chirra
     given-names: Lokesh Reddy
     orcid: "https://orcid.org/0009-0000-7633-761X"
+    affiliation: "Independent Researcher"
+  - family-names: "Maddika"
+    given-names: "Srikanth Reddy"
+    orcid: "https://orcid.org/0009-0009-1904-762X"
+    affiliation: "Department of Internal Medicine, WellStar Spalding Regional Hospital, Griffin, GA, USA"
 repository-code: "https://github.com/lokeshreddychirra/single-lead-ecg-benchmark"
 version: "1.0.0"
 date-released: "2026-12-08"
@@ -17,5 +22,10 @@ preferred-citation:
     - family-names: Chirra
       given-names: Lokesh Reddy
       orcid: "https://orcid.org/0009-0000-7633-761X"
+      affiliation: "Independent Researcher"
+    - family-names: "Maddika"
+      given-names: "Srikanth Reddy"
+      orcid: "https://orcid.org/0009-0009-1904-762X"
+      affiliation: "Department of Internal Medicine, WellStar Spalding Regional Hospital, Griffin, GA, USA"
   year: 2026
   notes: "Manuscript in preparation"

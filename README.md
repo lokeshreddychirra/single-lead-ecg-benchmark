@@ -2,7 +2,7 @@
 
 Code, trained weights and results for the paper
 
-> Chirra LR. *Single-Lead versus 12-Lead Deep Learning ECG: Preserved Atrial Fibrillation Detection, Reduced Myocardial Infarction Discrimination.* Manuscript in preparation, 2026.
+> Chirra LR, Maddika SR. *Single-Lead versus 12-Lead Deep Learning ECG: Preserved Atrial Fibrillation Detection, Reduced Myocardial Infarction Discrimination.* Manuscript in preparation, 2026.
 
 The study trains the same models on 12 leads, the six limb leads, lead II and lead I (the lead a smartwatch records, here from hospital ECGs) of PTB-XL, and compares what each diagnosis loses. It covers accuracy, calibration, results by sex and age, and an external check on two datasets from the PhysioNet/Computing in Cardiology Challenge 2021. Post hoc analyses added after a pre-submission review test the frozen models on handheld single-lead recordings (Challenge 2017, AliveCor) and on the PTB Diagnostic ECG Database (case-control, MI). The study protocol (`protocol.md`) was written before any model was trained.
 
